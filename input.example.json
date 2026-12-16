@@ -1,0 +1,11 @@
+{
+  "queries": [
+    "electric vehicles"
+  ],
+  "language": "en",
+  "country": "US",
+  "timeWindow": "7d",
+  "maxArticlesPerQuery": 100,
+  "maxResults": 100,
+  "resolveUrls": true
+}
