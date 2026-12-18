@@ -6,6 +6,8 @@ It is built for media monitoring, PR and competitor tracking, news datasets for 
 
 **Where it runs:** [https://apify.com/graphphd/google-news-scraper](https://apify.com/graphphd/google-news-scraper) on the Apify platform. **Price:** $1.50 per 1,000 articles, plus $0.001 per run; the same on every Apify plan, and the free plan's monthly credit is enough for a first run. You pay for rows saved to the dataset, nothing else.
 
+**Availability (December 2026):** the Store page opens in mid-January 2027, because Apify lets a new account publish five Actors per month and the first five went ahead of this one. Until then the Actor runs by invitation: [open an issue](https://github.com/graph-lgtm/google-news-scraper/issues/new) with the email of your Apify account and I will share the Actor with you. The examples below work unchanged once you have access.
+
 This repository holds ready-to-run examples for calling the Actor from Python, Node.js, curl and a schedule, plus example inputs and a redacted sample of the output. The Actor's own documentation (every field, FAQ, limits) is on the Store page.
 
 ## Quick start
